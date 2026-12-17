@@ -15,8 +15,8 @@
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
           <li><a href="#wits-projects">Wits Projects</a></li>
+          <li><a href="#projects">Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -32,8 +32,8 @@
         <div class="menu-links">
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#wits-projects" onclick="toggleMenu()">Wits Projects</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
         </div>
       </div>
@@ -271,116 +271,6 @@
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon arrow"
-        onclick="location.href='./#projects'"
-      />
-    </section>
-    <section id="projects">
-      <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers">
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/OnyX_Excel_Banner.png"
-                alt="OnyX Coffee Analysis"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">OnyX Coffee Sales Performance Analysis: 2019-2024, Implemented in Microsoft Excel</h3>
-            <div class="text-container">
-              <p>
-                This analysis involved the development of an <b>interactive dashboard</b>. 
-                <br><br>
-                Access the <b>GitHub</b> repository for in-depth information. View a live, interactive demonstration of the Excel workbook by selecting <b>Live Demo</b>.
-              </p>
-            </div>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/svmkhize/Onyx-Coffee-2019-to-2024-Sales-Analysis-on-Microsoft-Excel/blob/main/README.md'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://www.loom.com/share/cf6c9fc9cbef4084b240b54cb1bafd85?sid=087cd9cb-fdcb-45a1-9749-66565b2778ce'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/OnyX_SQL_Banner.png"
-                alt="Project 3"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Analyzing OnyX Coffee Sales Data from 2019 to 2024 with SQL for Business Insights</h3>
-
-             <div class="text-container">
-              <p>
-                By leveraging SQL to extract sales data from the database, this analysis empowers the Onyx Coffee leadership team to answer critical strategic questions and make data-driven decisions. 
-                <br><br>
-               Explore the <b>GitHub</b> repository for detailed insights. See a brief demonstration via the <b>Live Demo</b>.
-              </p>
-            </div>
-            <div class="btn-container">
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/svmkhize/Analyzing-OnyX-Coffee-Sales-Data-from-2019-to-2024-with-SQL-for-Business-Insights/blob/main/README.md'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          <div class="details-container color-container">
-            <div class="article-container">
-              <img
-                src="./assets/SQL_2_PowerBI_Banner.png"
-                alt="Project 2"
-                class="project-img"
-              />
-            </div>
-            <h2 class="experience-sub-title project-title">Leveraging SQL and Microsoft Power BI to Analyze OnyX Coffee Sales Data (2019-2024) for Business Insights.</h3>
-            
-            <p>
-              This analysis extracted sales data from the database using <b>SQL</b>, and then used that data to develop an <b>interactive dashboard</b> within <b>Microsoft Power BI</b>. 
-              <br><br>
-              Explore the <b>GitHub</b> repository for detailed information, or experience the interactive Microsoft Power BI dashboard with the <b>Live Demo</b>.
-        
-            </p>
-            <div class="btn-container">
-              
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/svmkhize/OnyX-Coffee-2019-to-2022-Sales-Analysis-on-Microsoft-Power-BI'"
-              >
-                Github
-              </button>
-              <button
-                class="btn btn-color-2 project-btn"
-                onclick="location.href='https://github.com/svmkhize/OnyX-Coffee-2019-to-2022-Sales-Analysis-on-Microsoft-Power-BI'"
-              >
-                Live Demo
-              </button>
-            </div>
-          </div>
-          
-        </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
         onclick="location.href='./#wits-projects'"
       />
     </section>
@@ -391,6 +281,14 @@
         Coursework from my Postgraduate Diploma in Science in the field of Data Science at the University of the Witwatersrand (NQF 8),
         covering machine learning, big data, text mining, health analytics, spatial analytics and business intelligence.
       </p>
+      <div class="btn-container wits-btns">
+        <button
+          class="btn btn-color-2 project-btn"
+          onclick="location.href='https://github.com/svmkhize/Wits-PGDip-Data-Science-Portfolio-repo'"
+        >
+          View notebooks &amp; reports on GitHub
+        </button>
+      </div>
       <div class="wits-grid">
         <div class="details-container color-container wits-card">
           <h2 class="experience-sub-title project-title">Social Media Text Mining, Sentiment &amp; Network Analysis</h2>
@@ -424,6 +322,107 @@
         </div>
       </div>
     </section>
+    <section id="projects">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/OnyX_Excel_Banner.png"
+                alt="OnyX Coffee Analysis"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">OnyX Coffee Sales Performance Analysis: 2019-2024, Implemented in Microsoft Excel</h3>
+            <div class="text-container">
+              <p>
+                This analysis involved the development of an <b>interactive dashboard</b>. 
+                <br><br>
+                Access the <b>GitHub</b> repository for in-depth information.
+              </p>
+            </div>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/svmkhize/Onyx-Coffee-2019-to-2024-Sales-Analysis-on-Microsoft-Excel/blob/main/README.md'"
+              >
+                Github
+              </button>
+              <button class="btn btn-color-2 project-btn btn-disabled" disabled title="Live demo not available">
+                Live Demo
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/OnyX_SQL_Banner.png"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Analyzing OnyX Coffee Sales Data from 2019 to 2024 with SQL for Business Insights</h3>
+
+             <div class="text-container">
+              <p>
+                By leveraging SQL to extract sales data from the database, this analysis empowers the Onyx Coffee leadership team to answer critical strategic questions and make data-driven decisions. 
+                <br><br>
+               Explore the <b>GitHub</b> repository for detailed insights.
+              </p>
+            </div>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/svmkhize/Analyzing-OnyX-Coffee-Sales-Data-from-2019-to-2024-with-SQL-for-Business-Insights/blob/main/README.md'"
+              >
+                Github
+              </button>
+              <button class="btn btn-color-2 project-btn btn-disabled" disabled title="Live demo not available">
+                Live Demo
+              </button>
+            </div>
+          </div>
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/SQL_2_PowerBI_Banner.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Leveraging SQL and Microsoft Power BI to Analyze OnyX Coffee Sales Data (2019-2024) for Business Insights.</h3>
+            
+            <p>
+              This analysis extracted sales data from the database using <b>SQL</b>, and then used that data to develop an <b>interactive dashboard</b> within <b>Microsoft Power BI</b>. 
+              <br><br>
+              Explore the <b>GitHub</b> repository for detailed information.
+        
+            </p>
+            <div class="btn-container">
+              
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/svmkhize/OnyX-Coffee-2019-to-2022-Sales-Analysis-on-Microsoft-Power-BI'"
+              >
+                Github
+              </button>
+              <button class="btn btn-color-2 project-btn btn-disabled" disabled title="Live demo not available">
+                Live Demo
+              </button>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
     <section id="contact">
       <p class="section__text__p1">Get in Touch</p>
       <h1 class="title">Contact Me</h1>
@@ -452,8 +451,8 @@
           <ul class="nav-links">
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-          <li><a href="#wits-projects">Wits Projects</a></li>
+            <li><a href="#wits-projects">Wits Projects</a></li>
+          <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
