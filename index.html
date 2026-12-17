@@ -16,6 +16,7 @@
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
+          <li><a href="#wits-projects">Wits Projects</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -32,6 +33,7 @@
           <li><a href="#about" onclick="toggleMenu()">About</a></li>
           <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
           <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#wits-projects" onclick="toggleMenu()">Wits Projects</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
         </div>
       </div>
@@ -43,7 +45,7 @@
       <div class="section__text">
         <p class="section__text__p1">Hello, I'm</p>
         <h1 class="title">Sibusiso Mkhize</h1>
-        <p class="section__text__p2">Data Enthusiast</p>
+        <p class="section__text__p2">Data Analyst | Data Science (PGDip, Wits)</p>
         <div class="btn-container">
           <button
             class="btn btn-color-2"
@@ -241,6 +243,28 @@
                 <p>Intermediate</p>
               </div>
             </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>PySpark (Big Data)</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <img
+                src="./assets/checkmark.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <div>
+                <h3>Text Mining &amp; Sentiment Analysis</h3>
+                <p>Intermediate</p>
+              </div>
+            </article>
           </div>
         </div>
       <img
@@ -357,8 +381,48 @@
         src="./assets/arrow.png"
         alt="Arrow icon"
         class="icon arrow"
-        onclick="location.href='./#contact'"
+        onclick="location.href='./#wits-projects'"
       />
+    </section>
+    <section id="wits-projects">
+      <p class="section__text__p1">Portfolio of Evidence</p>
+      <h1 class="title">Wits PGDip Data Science Projects (2024)</h1>
+      <p class="wits-intro">
+        Coursework from my Postgraduate Diploma in Science in the field of Data Science at the University of the Witwatersrand (NQF 8),
+        covering machine learning, big data, text mining, health analytics, spatial analytics and business intelligence.
+      </p>
+      <div class="wits-grid">
+        <div class="details-container color-container wits-card">
+          <h2 class="experience-sub-title project-title">Social Media Text Mining, Sentiment &amp; Network Analysis</h2>
+          <p class="wits-tag">SLLS5027A · Python, TextBlob, NetworkX</p>
+          <p class="wits-body">Mined a 394,270-tweet dataset for hashtags, mentions and tweet volume over time. Classified 3,933 de-duplicated tweets by sentiment (1,833 positive, 1,492 neutral, 608 negative) and built retweet and mention networks, using in-degree, betweenness and PageRank to find influencers and communities.</p>
+        </div>
+        <div class="details-container color-container wits-card">
+          <h2 class="experience-sub-title project-title">Big Data Income Classification with PySpark</h2>
+          <p class="wits-tag">COMS5020A · PySpark ML, Spark SQL</p>
+          <p class="wits-body">Built a Spark ML pipeline (StringIndexer, one-hot encoding, VectorAssembler) on census data and compared decision tree, random forest and gradient-boosted tree classifiers. Grid search with cross-validation raised the best model's ROC-AUC from 0.904 to 0.914.</p>
+        </div>
+        <div class="details-container color-container wits-card">
+          <h2 class="experience-sub-title project-title">Health Analytics Predictive Modelling</h2>
+          <p class="wits-tag">COMS5027A · Python, scikit-learn</p>
+          <p class="wits-body">Five lab projects, each with a written report: insurance-cost linear regression (R&sup2; 0.795), heart-attack logistic regression (accuracy 0.85), breast-cancer decision tree with PCA (94% to 96% accuracy), k-means clustering of 3,347 air-pollution readings, and IterativeImputer for missing air-quality data.</p>
+        </div>
+        <div class="details-container color-container wits-card">
+          <h2 class="experience-sub-title project-title">Education Dashboards with SQL &amp; Power BI</h2>
+          <p class="wits-tag">COMS5023A · MySQL, Power BI, DAX</p>
+          <p class="wits-body">Created and queried MySQL databases with joins, cleaned 1,720 learner records, and built interactive Power BI dashboards with DAX measures (pass rate by age group), slicers, map, funnel and drill-down visuals on teacher training and underperforming schools.</p>
+        </div>
+        <div class="details-container color-container wits-card">
+          <h2 class="experience-sub-title project-title">Spatio-temporal &amp; Remote-Sensing Analytics</h2>
+          <p class="wits-tag">GEOL5013A · Python, GeostatsPy, TensorFlow</p>
+          <p class="wits-body">Modelled spatial continuity with variograms and compared inverse-distance weighting with kriging. Compared k-means clusters on original and PCA-reduced satellite data, and trained an autoencoder to flag reconstruction-error anomalies in spectral bands.</p>
+        </div>
+        <div class="details-container color-container wits-card">
+          <h2 class="experience-sub-title project-title">Machine Learning in Chemistry &amp; Applied ML</h2>
+          <p class="wits-tag">COMS5024A / COMS5026A · scikit-learn, RDKit</p>
+          <p class="wits-body">Used RDKit molecular descriptors to predict melting and boiling points, solubility regression (R&sup2; 0.689), wine classification and fingerprint similarity. Implemented perceptrons, multi-layer perceptrons and a random-forest rice classifier (F1 0.95).</p>
+        </div>
+      </div>
     </section>
     <section id="contact">
       <p class="section__text__p1">Get in Touch</p>
@@ -389,11 +453,12 @@
             <li><a href="#about">About</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#projects">Projects</a></li>
+          <li><a href="#wits-projects">Wits Projects</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </div>
       </nav>
-      <p>Copyright &#169; 2025 Sibusiso Mkhize. All Rights Reserved.</p>
+      <p>Copyright &#169; 2026 Sibusiso Mkhize. All Rights Reserved.</p>
     </footer>
     <script src="script.js"></script>
   </body>

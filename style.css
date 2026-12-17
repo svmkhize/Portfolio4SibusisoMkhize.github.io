@@ -430,3 +430,56 @@ footer {
 footer p {
   text-align: center;
 }
+
+/* WITS PROJECTS SECTION */
+
+#wits-projects {
+  height: fit-content;
+  margin-bottom: 4rem;
+}
+
+.wits-intro {
+  max-width: 60rem;
+  margin: 1rem auto 0;
+  text-align: center;
+  color: rgb(85, 85, 85);
+}
+
+.wits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.wits-card {
+  text-align: left;
+}
+
+.wits-tag {
+  margin: 0 1rem 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: rgb(85, 85, 85);
+}
+
+.wits-body {
+  margin: 0 1rem;
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 1400px) {
+  .wits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .wits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wits-card .project-title {
+  font-size: 1.35rem;
+}
