@@ -487,3 +487,11 @@ footer p {
 .wits-btns {
   margin-top: 1.5rem;
 }
+
+.btn-disabled,
+.btn-disabled:hover {
+  opacity: 0.45;
+  cursor: not-allowed;
+  background: none;
+  color: black;
+}
